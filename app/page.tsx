@@ -1,31 +1,35 @@
 'use client'
 
 import Image from "next/image";
-import profilePic from '@/public/assets/profilepics.png'
+import { FaAngular, FaBootstrap, FaGithub, FaHtml5, FaLaravel, FaWordpress } from "react-icons/fa";
+import { SiCss3, SiDart, SiPhp, SiTypescript } from "react-icons/si";
+import { TbBrandJavascript, TbBrandReactNative } from "react-icons/tb";
+import { RiNextjsFill, RiNodejsLine, RiReactjsLine, RiTailwindCssFill, RiVuejsFill } from "react-icons/ri";
+import { FaFlutter } from "react-icons/fa6";
+
 export default function Home() {
   return (
-    <div className="bg-[#0D1321] text-white min-h-screen flex items-center justify-center p-5">
-      <section className="max-w-7xl w-full flex flex-col md:flex-row items-center justify-between gap-10">
+    <div className="bg-[#0D1321] text-white min-h-screen">
+      {/* SECTION 1 */}
+      <section className="max-w-7xl mx-auto px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
         {/* Left Side */}
         <div className="md:w-2/3 w-full space-y-8 text-center md:text-left">
           <p className="text-2xl lg:text-5xl font-bold leading-snug text-slate-100">
             Crafting modern, scalable, responsive, and high-performing<br className="hidden md:block" />
             Web & Mobile Applications
           </p>
-
           <a
             href="/resume.pdf"
             className="inline-block px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold transition duration-300"
           >
-            Download Resume
+            Download My Resume
           </a>
         </div>
-
 
         {/* Right Side */}
         <div className="md:w-1/3 w-full flex justify-center md:justify-end">
           <Image
-            src={profilePic}
+            src="/assets/profilepics.png"
             alt="Stephen Ayanrinde"
             width={400}
             height={400}
@@ -34,110 +38,340 @@ export default function Home() {
           />
         </div>
       </section>
+
+      {/* SECTION 2 */}
+      <section className="max-w-7xl mx-auto px-5 py-16">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-10">
+          {/* About Me */}
+          <div className="md:w-1/2 space-y-4">
+            <h2 className="text-3xl font-bold text-slate-100">About Me</h2>
+            <h3 className="text-xl font-semibold text-slate-200">Software Engineer</h3>
+            <p className="text-slate-400 leading-relaxed">
+              An experienced and results-driven Software Engineer specialized in modern, responsive Web and Native Application Development, with expertise spanning both Frontend and Backend technologies. I bring years of experience delivering robust solutions for reputable organizations across various industries.
+              <br /><br />
+              Known for my attention to details and problem-solving mindset, I stay current with emerging technologies and thrive in fast-paced environments. I’m an effective communicator and collaborative team player, blending innovation with industry best practices to deliver scalable, high-performance applications.
+            </p>
+          </div>
+
+          {/* Skills */}
+          <div className="md:w-1/2">
+            <h2 className="text-3xl font-bold text-slate-100 mb-6">Skills</h2>
+            <div className="grid grid-cols-4 sm:grid-cols-5 gap-4">
+              <div title="React Native" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <TbBrandReactNative
+                  className="w-6 h-6 text-[#61DAFB] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Next.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiNextjsFill
+                  className="w-6 h-6 text-white group-hover:text-[#38BDF8] transition-colors duration-300"
+                />
+              </div>
+              <div title="Flutter" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaFlutter
+                  className="w-6 h-6 text-[#02569B] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Vue.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiVuejsFill
+                  className="w-6 h-6 text-[#42b883] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="React JS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiReactjsLine
+                  className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Angular" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaAngular
+                  className="w-6 h-6 text-[#DD0031] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Laravel" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaLaravel
+                  className="w-6 h-6 text-[#FF2D20] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Node.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiNodejsLine
+                  className="w-6 h-6 text-[#68A063] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Tailwind" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiTailwindCssFill
+                  className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Bootstrap" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaBootstrap
+                  className="w-6 h-6 text-[#7952B3] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="PHP" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiPhp
+                  className="w-6 h-6 text-[#777BB4] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="Dart" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiDart
+                  className="w-6 h-6 text-[#0175C2] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="GitHub" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaGithub
+                  className="w-6 h-6 text-white group-hover:text-[#f7df1e] transition-colors duration-300"
+                />
+              </div>
+              <div title="TypeScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiTypescript
+                  className="w-6 h-6 text-[#3178C6] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="JavaScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <TbBrandJavascript
+                  className="w-6 h-6 text-[#f7df1e] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="WordPress" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaWordpress
+                  className="w-6 h-6 text-[#21759B] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="CSS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiCss3
+                  className="w-6 h-6 text-[#264de4] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+              <div title="HTML" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaHtml5
+                  className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3 */}
+      <section className="max-w-7xl mx-auto px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+        <div className="md:w-3/4 w-full">
+          <h2 className="text-4xl font-bold text-slate-100 mb-6">Projects</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="/projects/bongs-erp" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/riderapp.png"
+                  alt="Bongs ERP Software"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs ERP Software</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">A scalable ERP platform for managing business resources.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#2563EB] text-xs font-medium text-white rounded-full">Featured</span>
+              </div>
+            </a>
+            <a href="/projects/project2" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project2.png"
+                  alt="Project 2"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 2 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 2 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#38BDF8] text-xs font-medium text-white rounded-full">New</span>
+              </div>
+            </a>
+            <a href="/projects/project3" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project3.png"
+                  alt="Project 3"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 3 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 3 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#10B981] text-xs font-medium text-white rounded-full">In Progress</span>
+              </div>
+            </a>
+            <a href="/projects/project4" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project4.png"
+                  alt="Project 4"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 4 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 4 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#F59E0B] text-xs font-medium text-white rounded-full">Popular</span>
+              </div>
+            </a>
+            <a href="/projects/project5" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project5.png"
+                  alt="Project 5"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 5 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 5 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#8B5CF6] text-xs font-medium text-white rounded-full">Innovative</span>
+              </div>
+            </a>
+            <a href="/projects/project6" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project6.png"
+                  alt="Project 6"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 6 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 6 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#EF4444] text-xs font-medium text-white rounded-full">Completed</span>
+              </div>
+            </a>
+            <a href="/projects/project7" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project7.png"
+                  alt="Project 7"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 7 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 7 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#6B7280] text-xs font-medium text-white rounded-full">Beta</span>
+              </div>
+            </a>
+            <a href="/projects/project8" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project8.png"
+                  alt="Project 8"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 8 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 8 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#34D399] text-xs font-medium text-white rounded-full">Released</span>
+              </div>
+            </a>
+            <a href="/projects/project9" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project9.png"
+                  alt="Project 9"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 9 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 9 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#F472B6] text-xs font-medium text-white rounded-full">Creative</span>
+              </div>
+            </a>
+            <a href="/projects/project10" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project10.png"
+                  alt="Project 10"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+              </div>
+            </a>
+            <a href="/projects/project10" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project10.png"
+                  alt="Project 10"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+              </div>
+            </a>
+            <a href="/projects/project10" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/project10.png"
+                  alt="Project 10"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+              </div>
+            </a>
+            <a href="/more-projects" className="block mt-6 text-center">
+              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Projects</span>
+            </a>
+          </div>
+        </div>
+
+        <div className="md:w-1/4 w-full">
+          <div className="bg-gradient-to-br from-[#1E40AF] to-[#2563EB] p-8 rounded-lg shadow-2xl border-4 border-yellow-400 animate-pulse">
+            <h2 className="text-4xl font-bold text-white mb-6 text-center">Contact Me</h2>
+            <p className="text-white text-center mb-4">Get in touch for collaboration or inquiries!</p>
+            <p className="text-white text-center">olutayostephen@gmail.com</p>
+            <p className="text-white text-center">+234 816360501</p>
+            <div className="flex justify-center gap-4 mt-6">
+              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12zm-10-7h8v2h-8v-2zm0-4h8v2h-8v-2zm-4 8h2v-2H6v2zm0-4h2v-2H6v2zm0-4h2V6H6v2z" /></svg></span>
+              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z" /></svg></span>
+              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" /></svg></span>
+              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z" /></svg></span>
+            </div>
+            <a href="/resume.pdf" className="block mt-6 text-center">
+              <span className="inline-block px-4 py-2 bg-yellow-400 hover:bg-yellow-500 text-[#0D1321] font-bold rounded-lg transition duration-300">Download My Resume</span>
+            </a>
+          </div>
+          <h2 className="text-4xl font-bold text-slate-100 mt-10 mb-6">Recommendations</h2>
+          <div className="space-y-6">
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+              <p className="text-slate-400 italic">"Stephen delivered a highly responsive web application that exceeded our expectations. His attention to detail and technical expertise were outstanding!"</p>
+              <p className="text-slate-200 mt-4 font-semibold">- John Doe, CTO at TechCorp</p>
+            </div>
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+              <p className="text-slate-400 italic">"Working with Stephen was a pleasure. He transformed our mobile app idea into a fully functional product with amazing speed and quality."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Jane Smith, Project Manager at Innovate Solutions</p>
+            </div>
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+              <p className="text-slate-400 italic">"Stephen delivered a highly responsive web application that exceeded our expectations. His attention to detail and technical expertise were outstanding!"</p>
+              <p className="text-slate-200 mt-4 font-semibold">- John Doe, CTO at TechCorp</p>
+            </div>
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+              <p className="text-slate-400 italic">"Working with Stephen was a pleasure. He transformed our mobile app idea into a fully functional product with amazing speed and quality."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Jane Smith, Project Manager at Innovate Solutions</p>
+            </div>
+            <a href="/more-recommendations" className="block mt-6 text-center">
+              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Recommendations</span>
+            </a>
+          </div>
+        </div>
+
+      </section>
     </div>
-
-    /* I am a highly skilled Software Engineer with expertise in modern, responsive Web and Native Application Development—across both FrontEnd and BackEnd. With years of experience at reputable organizations across diverse sectors, I specialize in Project Implementation, Human Resource Tech, and CRM solutions.
-           <br /><br />
-           I’m a quality-focused problem solver, adept at the latest industry trends, and thrive in dynamic environments. As a strong communicator and collaborative team player, I combine innovation with standard-driven execution, and adapt quickly while managing multiple tasks effectively. */
-
-
-
-    // <div 1f2937 className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-    //   <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-    //     <Image
-    //       className="dark:invert"
-    //       src="/next.svg"
-    //       alt="Next.js logo"
-    //       width={180}
-    //       height={38}
-    //       priority
-    //     />
-    //     <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-    //       <li className="mb-2 tracking-[-.01em]">
-    //         Get started by editing{" "}
-    //         <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-    //           app/page.tsx
-    //         </code>
-    //         .
-    //       </li>
-    //       <li className="tracking-[-.01em]">
-    //         Save and see your changes instantly.
-    //       </li>
-    //     </ol>
-
-    //     <div className="flex gap-4 items-center flex-col sm:flex-row">
-    //       <a
-    //         className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-    //         href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-    //         target="_blank"
-    //         rel="noopener noreferrer"
-    //       >
-    //         <Image
-    //           className="dark:invert"
-    //           src="/vercel.svg"
-    //           alt="Vercel logomark"
-    //           width={20}
-    //           height={20}
-    //         />
-    //         Deploy now
-    //       </a>
-    //       <a
-    //         className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-    //         href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-    //         target="_blank"
-    //         rel="noopener noreferrer"
-    //       >
-    //         Read our docs
-    //       </a>
-    //     </div>
-    //   </main>
-    //   <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-    //     <a
-    //       className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-    //       href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-    //       target="_blank"
-    //       rel="noopener noreferrer"
-    //     >
-    //       <Image
-    //         aria-hidden
-    //         src="/file.svg"
-    //         alt="File icon"
-    //         width={16}
-    //         height={16}
-    //       />
-    //       Learn
-    //     </a>
-    //     <a
-    //       className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-    //       href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-    //       target="_blank"
-    //       rel="noopener noreferrer"
-    //     >
-    //       <Image
-    //         aria-hidden
-    //         src="/window.svg"
-    //         alt="Window icon"
-    //         width={16}
-    //         height={16}
-    //       />
-    //       Examples
-    //     </a>
-    //     <a
-    //       className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-    //       href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-    //       target="_blank"
-    //       rel="noopener noreferrer"
-    //     >
-    //       <Image
-    //         aria-hidden
-    //         src="/globe.svg"
-    //         alt="Globe icon"
-    //         width={16}
-    //         height={16}
-    //       />
-    //       Go to nextjs.org →
-    //     </a>
-    //   </footer>
-    // </div>
   );
 }
