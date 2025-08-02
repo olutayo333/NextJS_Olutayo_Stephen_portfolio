@@ -14,12 +14,12 @@ export default function Home() {
   return (
     <div className="bg-[#0D1321] text-white min-h-screen">
       {/* SECTION 1 */}
-      <section className="max-w-7xl mx-auto px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+      <section className=" mx-auto md:px-15 px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
         {/* Left Side */}
         <div className="md:w-2/3 w-full space-y-8 text-center md:text-left">
-          <p className="text-2xl lg:text-5xl font-bold leading-snug text-slate-100">
-            Crafting modern, scalable, responsive, and high-performing<br className="hidden md:block" />
-            Web & Mobile Applications
+          <p className="text-2xl lg:text-5xl font-bold lg:leading-snug text-slate-100">
+            Crafting Modern, Scalable, Responsive, and High-Performing<br className="hidden md:block" />
+            <span className="ml-1">Web & Native Applications</span>
           </p>
           <a
             href='https://docs.google.com/document/d/14rsRJHg61w0CfOcSs6irjDN4I8UvifWY'
@@ -44,8 +44,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SECTION 2 */}
-      <section className="max-w-7xl mx-auto px-5 py-10">
+      {/* SECTION 2 max-w-7xl */}
+      <section className=" mx-auto md:px-15 px-5 py-10">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10">
           {/* About Me */}
           <div className="md:w-1/2 space-y-4">
@@ -160,10 +160,11 @@ export default function Home() {
       {/* SECTION 3 */}
       <section className=" mx-auto lg:px-10 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
         <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
-          <h2 className="text-4xl font-bold text-slate-100 mb-6">Projects</h2>
+          <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <a href="#" className="block" target="blank">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              {/* <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group"> */}
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
                   alt="Dispatch Rider App"
@@ -184,7 +185,7 @@ export default function Home() {
               </div>
             </a>
             <a href="https://dev.dpanalyticsolution.com/" className="block" target="blank">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/bongs.png"
                   alt="Bongs ERP Software"
@@ -205,7 +206,7 @@ export default function Home() {
               </div>
             </a>
             <a href="https://devcargostation.dpanalyticsolution.com/" className="block" target="blank">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/cargostation.png"
                   alt="Cargo Station"
@@ -226,7 +227,7 @@ export default function Home() {
               </div>
             </a>
             <a href="#" className="block" target="blank">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/swiftwave2.png"
                   alt="Swiftwave"
@@ -247,7 +248,7 @@ export default function Home() {
               </div>
             </a>
             <a href="https://devrealestatelink.dpanalyticsolution.com/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/realestate.png"
                   alt="Real Estate App"
@@ -268,7 +269,7 @@ export default function Home() {
               </div>
             </a>
             <a href="https://dpanalyticsolution.com/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dpAnalytics.png"
                   alt="DpAnalytics solutions Website"
@@ -277,12 +278,18 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">DpAnalytics Solutions Website</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 6 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#EF4444] text-xs font-medium text-white rounded-full">Completed</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A Company website developed with Content Management Sysytem (Wordpress)."
+                >
+                  A Company website developed with Content Management Sysytem (Wordpress) .
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                </small>
               </div>
             </a>
             <a href="https://dparagons.com/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dparagons.png"
                   alt="Dpragons Website"
@@ -291,12 +298,18 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dpragons Website</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 7 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#6B7280] text-xs font-medium text-white rounded-full">Beta</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A Company website developed with Content Management Sysytem (Wordpress)."
+                >
+                  A Company website developed with Content Management Sysytem (Wordpress) .
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                </small>
               </div>
             </a>
             <a href="https://womenreform.ng/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/womenreform.png"
                   alt="Women Reform Organization Website"
@@ -305,12 +318,18 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Women Reform Organization Website</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 8 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#34D399] text-xs font-medium text-white rounded-full">Released</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="Company website developed with Content Management Sysytem (Wordpress)."
+                >
+                  Company website developed with Content Management Sysytem (Wordpress).
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                </small>
               </div>
             </a>
             <a href="https://pyrafieldhomes.com.ng/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/pyrafield.png"
                   alt="Pyrafield Homes Limited Website"
@@ -319,12 +338,18 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Pyrafield Homes Website</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 9 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#F472B6] text-xs font-medium text-white rounded-full">Creative</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="School website built and managed with Content Management Sysytem (Wordpress)"
+                >
+                  A Company website developed and managed with Content Management Sysytem (Wordpress) .
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                </small>
               </div>
             </a>
-            <a href="https://zoe.sch.ng/academics/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+            <a href="https://zoe.sch.ng/academics/" target="blank" className="block ">
+             <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/zoe.png"
                   alt="Zoe Schools Website"
@@ -333,12 +358,18 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Zoe Schools Website</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="School website built and managed with Content Management Sysytem (Wordpress)"
+                >
+                  School website built and managed with Content Management Sysytem (Wordpress) .
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                </small>
               </div>
             </a>
             <a href="https://bong-dev-backoffice.netlify.app/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/backoffice.png"
                   alt="Bongs backoffice"
@@ -347,12 +378,19 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs Backoffice</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A backoffice system for managing modules, subscription, subscribers and users, and price settings in BONGS ERP System."
+                >
+                  A Backoffice system for managing modules, subscription, subscribers and users, and price settings in BONGS ERP System.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Mailtrap, VPS</p>
+                </small>
               </div>
             </a>
             <a href="https://react-cap-plc-case-study-git-master-olutayo-stephens-projects.vercel.app/" target="blank" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/taskmgt.png"
                   alt="Task Management System"
@@ -361,12 +399,19 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Task Management System</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A task Management Application for employees to submit thier daily task"
+                >
+                  A Task Management Application for employees to submit thier daily task.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>React Js, JavaScript, HTML, CSS, Bootstrap</p>
+                  <p><b><u>Backend:</u></b> Nodejs, MongoDB</p>
+                </small>
               </div>
             </a>
             <a href="https://github.com/olutayo333" target="blank" className="block mt-6 text-center">
-              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Projects</span>
+              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Projects</span>
             </a>
           </div>
         </div>
@@ -479,7 +524,7 @@ export default function Home() {
               <p className="text-slate-200 mt-4 font-semibold">- Pyrafield Homes Limited</p>
             </div>
             <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="blank" className="block mt-6 text-center">
-              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Recommendations</span>
+              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Recommendations</span>
             </a>
           </div>
         </div>
