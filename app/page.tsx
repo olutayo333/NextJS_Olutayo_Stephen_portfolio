@@ -1,11 +1,14 @@
 'use client'
 
 import Image from "next/image";
-import { FaAngular, FaBootstrap, FaGithub, FaHtml5, FaLaravel, FaWordpress } from "react-icons/fa";
+import { FaAngular, FaBootstrap, FaGithub, FaHtml5, FaLaravel, FaPhoneVolume, FaWordpress } from "react-icons/fa";
 import { SiCss3, SiDart, SiPhp, SiTypescript } from "react-icons/si";
 import { TbBrandJavascript, TbBrandReactNative } from "react-icons/tb";
 import { RiNextjsFill, RiNodejsLine, RiReactjsLine, RiTailwindCssFill, RiVuejsFill } from "react-icons/ri";
-import { FaFlutter } from "react-icons/fa6";
+import { FaFacebook, FaFlutter, FaGithubAlt, FaLinkedin, FaSquareXTwitter } from "react-icons/fa6";
+import { MdMarkEmailUnread } from "react-icons/md";
+import Link from "next/link";
+import { IoLogoWhatsapp } from "react-icons/io5";
 
 export default function Home() {
   return (
@@ -338,15 +341,88 @@ export default function Home() {
             <h2 className="text-4xl font-bold text-white mb-6 text-center">Contact Me</h2>
             <p className="text-white text-center mb-4">Get in touch for collaboration or inquiries!</p>
             <p className="text-white text-center">olutayostephen@gmail.com</p>
-            <p className="text-white text-center">+234 816360501</p>
+            <p className="text-white text-center">+234816360501</p>
             <div className="flex justify-center gap-4 mt-6">
-              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12zm-10-7h8v2h-8v-2zm0-4h8v2h-8v-2zm-4 8h2v-2H6v2zm0-4h2v-2H6v2zm0-4h2V6H6v2z" /></svg></span>
-              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z" /></svg></span>
-              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" /></svg></span>
-              <span className="text-white hover:text-yellow-400 cursor-pointer transition duration-300"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z" /></svg></span>
+              {/* <Link className='mx-3' to='+2348163960501'> <span className='ms-5' >Phone: +234 8163960501</span> </Link>
+           <Link to='mailto:olutayostephen@gmail.com'> <span>Email: olutayostephen@gmail.com</span>  </Link> */}
+              <button
+                aria-label="Send me an email"
+                title="Send me an email"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+                onClick={() => window.location.href = "mailto:olutayostephen@gmail.com"}
+              >
+                <MdMarkEmailUnread className="w-6 h-6" />
+                <span className="sr-only">Send me an email</span>
+              </button>
+              <button
+                aria-label="Call me"
+                title="Call me"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+                onClick={() => window.location.href = "tel:+2348163960501"}
+              >
+                <FaPhoneVolume className="w-6 h-6" />
+                <span className="sr-only">Phone</span>
+              </button>
+              <a
+                href="https://wa.me/2348163960501"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                title="WhatsApp"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+              >
+                <IoLogoWhatsapp className="w-6 h-6" />
+                <span className="sr-only">WhatsApp</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Linkedin"
+                title="Linkedln"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+              >
+                <FaLinkedin className="w-6 h-6" />
+                <span className="sr-only">LinkedIn</span>
+              </a>
+              <a
+                href="https://github.com/olutayo333"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                title="GitHub"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+              >
+                <FaGithubAlt className="w-6 h-6" />
+                <span className="sr-only">GitHub</span>
+              </a>
+              <a
+                href="https://facebook.com/Iamolutayostephen"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                title="Facebook"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+              >
+                <FaFacebook className="w-6 h-6" />
+                <span className="sr-only">Facebook</span>
+              </a>
+              <a
+                href="https://x.com/OlutayoStephen1"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+                title="X"
+                className="flex items-center space-x-2 cursor-pointer transition duration-300 text-white hover:text-yellow-400"
+              >
+                <FaSquareXTwitter className="w-6 h-6" />
+                <span className="sr-only">X</span>
+              </a>
+
+              {/* https://twitter.com/OlutayoStephen1 */}
             </div>
             <a href="/resume.pdf" className="block mt-6 text-center">
-              <span className="inline-block px-4 py-2 bg-yellow-400 hover:bg-yellow-500 text-[#0D1321] font-bold rounded-lg transition duration-300">Download My Resume</span>
+              <span className="inline-block px-4 py-2 bg-yellow-400 hover:bg-yellow-500 text-[#0D1321] font-bold rounded-lg transition duration-300">View My Resume</span>
             </a>
           </div>
           <h2 className="text-4xl font-bold text-slate-100 mt-10 mb-6">Recommendations</h2>
