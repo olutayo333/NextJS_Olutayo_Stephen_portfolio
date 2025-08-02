@@ -19,7 +19,9 @@ export default function Home() {
             Web & Mobile Applications
           </p>
           <a
-            href="/resume.pdf"
+            href='https://docs.google.com/document/d/14rsRJHg61w0CfOcSs6irjDN4I8UvifWY'
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold transition duration-300"
           >
             Download My Resume
@@ -40,7 +42,7 @@ export default function Home() {
       </section>
 
       {/* SECTION 2 */}
-      <section className="max-w-7xl mx-auto px-5 py-16">
+      <section className="max-w-7xl mx-auto px-5 py-10">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10">
           {/* About Me */}
           <div className="md:w-1/2 space-y-4">
@@ -153,11 +155,11 @@ export default function Home() {
       </section>
 
       {/* SECTION 3 */}
-      <section className="max-w-7xl mx-auto px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
-        <div className="md:w-3/4 w-full border-r-2 text-slate-400">
+      <section className=" mx-auto lg:px-10 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+        <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
           <h2 className="text-4xl font-bold text-slate-100 mb-6">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <a href="/projects/bongs-erp" className="block">
+            <a href="#" className="block" target="blank">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
@@ -171,7 +173,7 @@ export default function Home() {
                 <span className="inline-block px-2 py-1 mt-2 bg-[#2563EB] text-xs font-medium text-white rounded-full">Featured</span>
               </div>
             </a>
-            <a href="/projects/project2" className="block">
+            <a href="https://dev.dpanalyticsolution.com/" className="block" target="blank">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/bongs.png"
@@ -185,7 +187,7 @@ export default function Home() {
                 <span className="inline-block px-2 py-1 mt-2 bg-[#38BDF8] text-xs font-medium text-white rounded-full">New</span>
               </div>
             </a>
-            <a href="/projects/project3" className="block">
+            <a href="https://devcargostation.dpanalyticsolution.com/" className="block" target="blank">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/cargostation.png"
@@ -199,7 +201,7 @@ export default function Home() {
                 <span className="inline-block px-2 py-1 mt-2 bg-[#10B981] text-xs font-medium text-white rounded-full">In Progress</span>
               </div>
             </a>
-            <a href="#" className="block">
+            <a href="#" className="block" target="blank">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/swiftwave2.png"
@@ -213,119 +215,119 @@ export default function Home() {
                 <span className="inline-block px-2 py-1 mt-2 bg-[#F59E0B] text-xs font-medium text-white rounded-full">Popular</span>
               </div>
             </a>
-            <a href="/projects/project5" className="block">
+            <a href="https://devrealestatelink.dpanalyticsolution.com/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project5.png"
-                  alt="Project 5"
+                  src="/assets/realestate.png"
+                  alt="Real Estate App"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 5 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Real Estate App</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 5 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#8B5CF6] text-xs font-medium text-white rounded-full">Innovative</span>
               </div>
             </a>
-            <a href="/projects/project6" className="block">
+            <a href="https://dpanalyticsolution.com/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project6.png"
-                  alt="Project 6"
+                  src="/assets/dpAnalytics.png"
+                  alt="DpAnalytics solutions Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 6 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">DpAnalytics Solutions Website</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 6 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#EF4444] text-xs font-medium text-white rounded-full">Completed</span>
               </div>
             </a>
-            <a href="/projects/project7" className="block">
+            <a href="https://dparagons.com/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project7.png"
-                  alt="Project 7"
+                  src="/assets/dparagons.png"
+                  alt="Dpragons Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 7 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dpragons Website</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 7 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#6B7280] text-xs font-medium text-white rounded-full">Beta</span>
               </div>
             </a>
-            <a href="/projects/project8" className="block">
+            <a href="https://womenreform.ng/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project8.png"
-                  alt="Project 8"
+                  src="/assets/womenreform.png"
+                  alt="Women Reform Organization Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 8 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Women Reform Organization Website</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 8 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#34D399] text-xs font-medium text-white rounded-full">Released</span>
               </div>
             </a>
-            <a href="/projects/project9" className="block">
+            <a href="https://pyrafieldhomes.com.ng/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project9.png"
-                  alt="Project 9"
+                  src="/assets/pyrafield.png"
+                  alt="Pyrafield Homes Limited Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 9 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Pyrafield Homes Website</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 9 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#F472B6] text-xs font-medium text-white rounded-full">Creative</span>
               </div>
             </a>
-            <a href="/projects/project10" className="block">
+            <a href="https://zoe.sch.ng/academics/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project10.png"
-                  alt="Project 10"
+                  src="/assets/zoe.png"
+                  alt="Zoe Schools Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Zoe Schools Website</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
               </div>
             </a>
-            <a href="/projects/project10" className="block">
+            <a href="https://bong-dev-backoffice.netlify.app/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project10.png"
-                  alt="Project 10"
+                  src="/assets/backoffice.png"
+                  alt="Bongs backoffice"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs Backoffice</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
               </div>
             </a>
-            <a href="/projects/project10" className="block">
+            <a href="https://react-cap-plc-case-study-git-master-olutayo-stephens-projects.vercel.app/" target="blank" className="block">
               <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project10.png"
-                  alt="Project 10"
+                  src="/assets/taskmgt.png"
+                  alt="Task Management System"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 10 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Task Management System</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 10 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#9333EA] text-xs font-medium text-white rounded-full">Experimental</span>
               </div>
             </a>
-            <a href="/more-projects" className="block mt-6 text-center">
+            <a href="https://github.com/olutayo333" target="blank" className="block mt-6 text-center">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Projects</span>
             </a>
           </div>
@@ -350,22 +352,22 @@ export default function Home() {
           <h2 className="text-4xl font-bold text-slate-100 mt-10 mb-6">Recommendations</h2>
           <div className="space-y-6">
             <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
-              <p className="text-slate-400 italic">"Stephen delivered a highly responsive web application that exceeded our expectations. His attention to detail and technical expertise were outstanding!"</p>
-              <p className="text-slate-200 mt-4 font-semibold">- John Doe, CTO at TechCorp</p>
+              <p className="text-slate-400 italic">"I highly recommend Olutayo Stephen as a skilled and dedicated web developer. His expertise in front-end and back-end technologies, attention to detail, and problem-solving abilities make him a valuable asset to any team. He is proactive, adaptable, and consistently deliver high-quality work. Any organization would benefit from his technical skills and collaborative mindset."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Ogunlade Adebayo, Software Engineer at Folio</p>
             </div>
             <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
-              <p className="text-slate-400 italic">"Working with Stephen was a pleasure. He transformed our mobile app idea into a fully functional product with amazing speed and quality."</p>
-              <p className="text-slate-200 mt-4 font-semibold">- Jane Smith, Project Manager at Innovate Solutions</p>
+              <p className="text-slate-400 italic">"I have the privilege of working with Mr Stephen at CEPHAS ICT Hub, He is a talented, hardworking, and dedicated Software Engineer with both Front End and Back End knowledge and experience. He is highly recommended."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Ilesanmi Adedayo John, Graduate Assistant at LampNetS</p>
             </div>
             <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
-              <p className="text-slate-400 italic">"Stephen delivered a highly responsive web application that exceeded our expectations. His attention to detail and technical expertise were outstanding!"</p>
-              <p className="text-slate-200 mt-4 font-semibold">- John Doe, CTO at TechCorp</p>
+              <p className="text-slate-400 italic">"During the time we worked together, I have seen how dedicated he is towards his work and how skillfully he overcomes complex challenges that are essential to being a software engineer."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Ademola Abdullahi, Software Instructor at Cephas Hub</p>
             </div>
             <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
-              <p className="text-slate-400 italic">"Working with Stephen was a pleasure. He transformed our mobile app idea into a fully functional product with amazing speed and quality."</p>
-              <p className="text-slate-200 mt-4 font-semibold">- Jane Smith, Project Manager at Innovate Solutions</p>
+              <p className="text-slate-400 italic">"He was a great resource for my company and my clients. He did great jobs on various projects. He helped increase the company sales and visibility on the internet through his Digital Marketing and Software Engineering skills. He worked tirelessly until goals and deadlines are met. He is always ready to learn and improve and welcomes feedback."</p>
+              <p className="text-slate-200 mt-4 font-semibold">- Pyrafield Homes Limited</p>
             </div>
-            <a href="/more-recommendations" className="block mt-6 text-center">
+            <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="blank" className="block mt-6 text-center">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Recommendations</span>
             </a>
           </div>
