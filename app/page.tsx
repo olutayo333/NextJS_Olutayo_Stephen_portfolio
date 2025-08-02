@@ -154,67 +154,67 @@ export default function Home() {
 
       {/* SECTION 3 */}
       <section className="max-w-7xl mx-auto px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
-        <div className="md:w-3/4 w-full">
+        <div className="md:w-3/4 w-full border-r-2 text-slate-400">
           <h2 className="text-4xl font-bold text-slate-100 mb-6">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <a href="/projects/bongs-erp" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
+                  alt="Dispatch Rider App"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dispatch Rider App</h3>
+                <p className="text-slate-400 mt-2 line-clamp-2">A scalable ERP platform for managing business resources.</p>
+                <span className="inline-block px-2 py-1 mt-2 bg-[#2563EB] text-xs font-medium text-white rounded-full">Featured</span>
+              </div>
+            </a>
+            <a href="/projects/project2" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/bongs.png"
                   alt="Bongs ERP Software"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs ERP Software</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">A scalable ERP platform for managing business resources.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#2563EB] text-xs font-medium text-white rounded-full">Featured</span>
-              </div>
-            </a>
-            <a href="/projects/project2" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/project2.png"
-                  alt="Project 2"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 2 Name</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 2 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#38BDF8] text-xs font-medium text-white rounded-full">New</span>
               </div>
             </a>
             <a href="/projects/project3" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project3.png"
-                  alt="Project 3"
+                  src="/assets/cargostation.png"
+                  alt="Cargo Station"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 3 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Cargo Station</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 3 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#10B981] text-xs font-medium text-white rounded-full">In Progress</span>
               </div>
             </a>
-            <a href="/projects/project4" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+            <a href="#" className="block">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/project4.png"
-                  alt="Project 4"
+                  src="/assets/swiftwave2.png"
+                  alt="Swiftwave"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Project 4 Name</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">SwiftWave</h3>
                 <p className="text-slate-400 mt-2 line-clamp-2">Description of project 4 goes here.</p>
                 <span className="inline-block px-2 py-1 mt-2 bg-[#F59E0B] text-xs font-medium text-white rounded-full">Popular</span>
               </div>
             </a>
             <a href="/projects/project5" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project5.png"
                   alt="Project 5"
@@ -228,7 +228,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project6" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project6.png"
                   alt="Project 6"
@@ -242,7 +242,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project7" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project7.png"
                   alt="Project 7"
@@ -256,7 +256,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project8" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project8.png"
                   alt="Project 8"
@@ -270,7 +270,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project9" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project9.png"
                   alt="Project 9"
@@ -284,7 +284,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project10" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project10.png"
                   alt="Project 10"
@@ -298,7 +298,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project10" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project10.png"
                   alt="Project 10"
@@ -312,7 +312,7 @@ export default function Home() {
               </div>
             </a>
             <a href="/projects/project10" className="block">
-              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/project10.png"
                   alt="Project 10"
