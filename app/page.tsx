@@ -171,9 +171,16 @@ export default function Home() {
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dispatch Rider App</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">A scalable ERP platform for managing business resources.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#2563EB] text-xs font-medium text-white rounded-full">Featured</span>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dispatch Rider Mobile App</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="The Rider Mobile App provides riders with a secure login, real-time task management, optimized navigation, barcode scanning, proof of delivery, failed delivery workflows, earnings tracking, automated status updates via geofencing, and an SOS emergency alert system to streamline daily operations and ensure safety."
+                >
+                  The Rider Mobile App provides riders with a secure login, real-time task management, optimized navigation, barcode scanning, proof of delivery, failed delivery workflows, earnings tracking, automated status updates via geofencing, and an SOS emergency alert system to streamline daily operations and ensure safety.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React Native, Redux, RTK Query, Firebase,</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS, Firebase</p>
+                </small>
               </div>
             </a>
             <a href="https://dev.dpanalyticsolution.com/" className="block" target="blank">
@@ -186,8 +193,15 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs ERP Software</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 2 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#38BDF8] text-xs font-medium text-white rounded-full">New</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A scalable web application for vessels and barges, designed to support operations across various fleet types, including offshore barges, vessels, rigs, and platforms."
+                >
+                  A scalable web application for vessels and barges, designed to support operations across various fleet types, including offshore barges, vessels, rigs, and platforms.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Next Js, Redux, RTK Query, Tailwind, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Mailtrap, VPS, Firebase</p>
+                </small>
               </div>
             </a>
             <a href="https://devcargostation.dpanalyticsolution.com/" className="block" target="blank">
@@ -200,8 +214,15 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Cargo Station</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 3 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#10B981] text-xs font-medium text-white rounded-full">In Progress</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A proprietary, end-to-end technology solution to manage the delivery of items from a brand's store directly to their end customers."
+                >
+                  A proprietary, end-to-end technology solution to manage the delivery of items from a brand's store directly to their end customers.
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b> React JS, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p>
+                </small>
               </div>
             </a>
             <a href="#" className="block" target="blank">
@@ -214,8 +235,15 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">SwiftWave</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 4 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#F59E0B] text-xs font-medium text-white rounded-full">Popular</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="Swiftwave Internship & Job Placement Platform(SwiftPlace)."
+                >
+                  Swiftwave Internship & Job Placement Platform(SwiftPlace).
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux Toolkit, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Ollama, Mailtrap, VPS</p>
+                </small>
               </div>
             </a>
             <a href="https://devrealestatelink.dpanalyticsolution.com/" target="blank" className="block">
@@ -228,8 +256,15 @@ export default function Home() {
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Real Estate App</h3>
-                <p className="text-slate-400 mt-2 line-clamp-2">Description of project 5 goes here.</p>
-                <span className="inline-block px-2 py-1 mt-2 bg-[#8B5CF6] text-xs font-medium text-white rounded-full">Innovative</span>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="An all-in-one real estate management platform that streamlines property listings, agent coordination, and owner interactions to drive seamless operations across the ecosystem."
+                >
+                  An all-in-one real estate management platform that streamlines property listings, agent coordination, and owner interactions to drive seamless operations across the ecosystem.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux, Zustand, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary,Mailtrap, VPS</p>
+                </small>
               </div>
             </a>
             <a href="https://dpanalyticsolution.com/" target="blank" className="block">
