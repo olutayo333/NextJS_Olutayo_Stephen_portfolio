@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Ayanrinde Olutayo Stephen",
   description: "Explore the portfolio of Ayanrinde Olutayo Stephen, a passionate Software Engineer building scalable, high-performance web and mobile applications.",
    icons: {
-    icon: "/favicon.jpg", // or .png or .svg
+    icon: "/favicon.jpg", 
   },
 };
 
