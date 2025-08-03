@@ -3,12 +3,12 @@
 import Image from "next/image";
 import { FaAngular, FaBootstrap, FaGithub, FaHtml5, FaLaravel, FaPhoneVolume, FaWordpress } from "react-icons/fa";
 import { SiCss3, SiDart, SiPhp, SiTypescript } from "react-icons/si";
-import { TbBrandJavascript, TbBrandReactNative } from "react-icons/tb";
+import { TbBrandJavascript, TbBrandMysql, TbBrandReactNative } from "react-icons/tb";
 import { RiNextjsFill, RiNodejsLine, RiReactjsLine, RiTailwindCssFill, RiVuejsFill } from "react-icons/ri";
 import { FaFacebook, FaFlutter, FaGithubAlt, FaLinkedin, FaSquareXTwitter } from "react-icons/fa6";
 import { MdMarkEmailUnread } from "react-icons/md";
 import Link from "next/link";
-import { IoLogoWhatsapp } from "react-icons/io5";
+import { IoLogoFirebase, IoLogoWhatsapp } from "react-icons/io5";
 
 export default function Home() {
   return (
@@ -27,7 +27,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="inline-block px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold transition duration-300"
           >
-            Download My Resume
+            View My Resume
           </a>
         </div>
 
@@ -62,96 +62,87 @@ export default function Home() {
           <div className="md:w-1/2">
             <h2 className="text-3xl font-bold text-slate-100 mb-6">Skills</h2>
             <div className="grid grid-cols-4 sm:grid-cols-5 gap-4">
-              <div title="React Native" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <TbBrandReactNative
-                  className="w-6 h-6 text-[#61DAFB] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="React Native" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <TbBrandReactNative className="w-6 h-6 text-[#61DAFB] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">React Native</span>
               </div>
-              <div title="Next.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <RiNextjsFill
-                  className="w-6 h-6 text-white group-hover:text-[#38BDF8] transition-colors duration-300"
-                />
+              <div title="Next.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiNextjsFill className="w-6 h-6 text-white group-hover:text-[#38BDF8] transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Next.js</span>
               </div>
-              <div title="Flutter" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaFlutter
-                  className="w-6 h-6 text-[#02569B] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Flutter" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaFlutter className="w-6 h-6 text-[#02569B] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Flutter</span>
               </div>
-              <div title="Vue.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <RiVuejsFill
-                  className="w-6 h-6 text-[#42b883] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Vue.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiVuejsFill className="w-6 h-6 text-[#42b883] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Vue.js</span>
               </div>
-              <div title="React JS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <RiReactjsLine
-                  className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="React JS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiReactjsLine className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">React JS</span>
               </div>
-              <div title="Angular" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaAngular
-                  className="w-6 h-6 text-[#DD0031] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Angular" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaAngular className="w-6 h-6 text-[#DD0031] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Angular</span>
               </div>
-              <div title="Laravel" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaLaravel
-                  className="w-6 h-6 text-[#FF2D20] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Laravel" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaLaravel className="w-6 h-6 text-[#FF2D20] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Laravel</span>
               </div>
-              <div title="Node.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <RiNodejsLine
-                  className="w-6 h-6 text-[#68A063] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Node.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiNodejsLine className="w-6 h-6 text-[#68A063] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Node.js</span>
               </div>
-              <div title="Tailwind" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <RiTailwindCssFill
-                  className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Tailwind" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <RiTailwindCssFill className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Tailwind</span>
               </div>
-              <div title="Bootstrap" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaBootstrap
-                  className="w-6 h-6 text-[#7952B3] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Bootstrap" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaBootstrap className="w-6 h-6 text-[#7952B3] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Bootstrap</span>
               </div>
-              <div title="PHP" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <SiPhp
-                  className="w-6 h-6 text-[#777BB4] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="PHP" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiPhp className="w-6 h-6 text-[#777BB4] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">PHP</span>
               </div>
-              <div title="Dart" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <SiDart
-                  className="w-6 h-6 text-[#0175C2] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Firebase" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <IoLogoFirebase className="w-6 h-6 text-[#FFCA28] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Firebase</span>
               </div>
-              <div title="GitHub" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaGithub
-                  className="w-6 h-6 text-white group-hover:text-[#f7df1e] transition-colors duration-300"
-                />
+              <div title="MYSQL" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <TbBrandMysql className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">MySQL</span>
               </div>
-              <div title="TypeScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <SiTypescript
-                  className="w-6 h-6 text-[#3178C6] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="Dart" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiDart className="w-6 h-6 text-[#0175C2] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">Dart</span>
               </div>
-              <div title="JavaScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <TbBrandJavascript
-                  className="w-6 h-6 text-[#f7df1e] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="GitHub" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaGithub className="w-6 h-6 text-white group-hover:text-[#f7df1e] transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">GitHub</span>
               </div>
-              <div title="WordPress" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaWordpress
-                  className="w-6 h-6 text-[#21759B] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="TypeScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiTypescript className="w-6 h-6 text-[#3178C6] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">TypeScript</span>
               </div>
-              <div title="CSS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <SiCss3
-                  className="w-6 h-6 text-[#264de4] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="JavaScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <TbBrandJavascript className="w-6 h-6 text-[#f7df1e] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">JavaScript</span>
               </div>
-              <div title="HTML" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
-                <FaHtml5
-                  className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300"
-                />
+              <div title="WordPress" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaWordpress className="w-6 h-6 text-[#21759B] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">WordPress</span>
               </div>
+              <div title="CSS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <SiCss3 className="w-6 h-6 text-[#264de4] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">CSS</span>
+              </div>
+              <div title="HTML" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+                <FaHtml5 className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300" />
+                <span className="text-xs text-white mt-2">HTML</span>
+              </div>
+
             </div>
           </div>
         </div>
@@ -349,7 +340,7 @@ export default function Home() {
               </div>
             </a>
             <a href="https://zoe.sch.ng/academics/" target="blank" className="block ">
-             <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/zoe.png"
                   alt="Zoe Schools Website"
@@ -371,7 +362,7 @@ export default function Home() {
             <a href="https://bong-dev-backoffice.netlify.app/" target="blank" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/backoffice.png"
+                  src="/assets/back_office.png"
                   alt="Bongs backoffice"
                   width={400}
                   height={200}
