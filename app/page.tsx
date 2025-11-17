@@ -44,7 +44,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SECTION 2 max-w-7xl */}
+      {/* SECTION 2 */}
       <section className=" mx-auto md:px-15 px-5 py-10">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10">
           {/* About Me */}
@@ -153,8 +153,90 @@ export default function Home() {
         <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
           <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <a href="#" className="block" target="blank">
-              {/* <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group"> */}
+            <a href="https://devbackoffice-cargo-station.netlify.app" target="_blank" rel="noopener noreferrer" className="block">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/cargostationbackoffice.png"
+                  alt="Cargo Station"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">CargoStation Backoffice </h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A centralized backoffice system that streamlines logistics operations, admin tasks, and real‑time tracking."
+                >
+                  A centralized backoffice system that streamlines logistics operations, admin tasks, and real‑time tracking.
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b> React JS, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p>
+                </small>
+              </div>
+            </a>
+            <a href="https://devmaincargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/maincargostation.PNG"
+                  alt="Cargo Station"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Freigth Forwarding App </h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A logistics solution that streamlines global freight forwarding, ensuring efficient transport from suppliers to customers."
+                >
+                  A logistics solution that streamlines global freight forwarding, ensuring efficient transport from suppliers to customers.
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b> React JS, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p>
+                </small>
+              </div>
+            </a>
+            <a href="https://dev-swiftwave.netlify.app/login" target="_blank" rel="noopener noreferrer" className="block">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/swiftwavebackoffice.PNG"
+                  alt="Swiftwave"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">SwiftWave Backoffice</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A streamlined backoffice platform designed to simplify admin tasks, manage operations, and boost efficiency"
+                >
+                  A streamlined backoffice platform designed to simplify admin tasks, manage operations, and boost efficiency.
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux Toolkit, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Ollama, Mailtrap, VPS</p>
+                </small>
+              </div>
+            </a>
+            <a href="https://emraaysolutions.com/" target="_blank" rel="noopener noreferrer" className="block">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/emraay.PNG"
+                  alt="Emraay Website"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Emraay Solutions Website</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A modern business website showcasing Emraay’s IT services and digital solutions."
+                >
+                  A modern business website showcasing Emraay’s IT services and digital solutions.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b>Wordpress, Javascript, PHP, HTML, CSS</p>
+                </small>
+              </div>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
@@ -175,7 +257,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dev.dpanalyticsolution.com/" className="block" target="blank">
+            <a href="https://dev.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/bongs.png"
@@ -196,7 +278,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devcargostation.dpanalyticsolution.com/" className="block" target="blank">
+            <a href="https://devcargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/cargostation.png"
@@ -205,7 +287,7 @@ export default function Home() {
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Cargo Station</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">CargoStation MileX</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
                   title="A proprietary, end-to-end technology solution to manage the delivery of items from a brand's store directly to their end customers."
                 >
@@ -217,7 +299,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="#" className="block" target="blank">
+            <a href="https://dev-swiftwave.netlify.app" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/swiftwave2.png"
@@ -238,7 +320,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devrealestatelink.dpanalyticsolution.com/" target="blank" className="block">
+            <a href="https://devrealestatelink.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/realestate.png"
@@ -259,7 +341,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dpanalyticsolution.com/" target="blank" className="block">
+            <a href="https://dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dpAnalytics.png"
@@ -279,7 +361,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dparagons.com/" target="blank" className="block">
+            <a href="https://dparagons.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dparagons.png"
@@ -299,7 +381,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://womenreform.ng/" target="blank" className="block">
+            <a href="https://womenreform.ng/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/womenreform.png"
@@ -319,7 +401,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://pyrafieldhomes.com.ng/" target="blank" className="block">
+            <a href="https://pyrafieldhomes.com.ng/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/pyrafield.png"
@@ -330,7 +412,7 @@ export default function Home() {
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Pyrafield Homes Website</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="School website built and managed with Content Management Sysytem (Wordpress)"
+                  title="A Company website developed and managed with Content Management Sysytem (Wordpress)"
                 >
                   A Company website developed and managed with Content Management Sysytem (Wordpress) .
                 </p>
@@ -339,27 +421,27 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://zoe.sch.ng/academics/" target="blank" className="block ">
+            <a href="https://dev.buildrentsell.com/" target="_blank" rel="noopener noreferrer" className="block ">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/zoe.png"
-                  alt="Zoe Schools Website"
+                  src="/assets/buildrentsell.png"
+                  alt="BuildRentSell Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Zoe Schools Website</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="School website built and managed with Content Management Sysytem (Wordpress)"
-                >
-                  School website built and managed with Content Management Sysytem (Wordpress) .
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">
+                  BuildRentSell (BRS) Website
+                </h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2" title="">
+                  A real estate platform designed to help users build, rent, and sell properties with ease and transparency.
                 </p>
                 <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                  <p><b><u>Frontend:</u></b>Next Js, React, JavaScript, Html, Css, Tailwind </p>
                 </small>
               </div>
             </a>
-            <a href="https://bong-dev-backoffice.netlify.app/" target="blank" className="block">
+            <a href="https://bong-dev-backoffice.netlify.app/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/back_office.png"
@@ -380,28 +462,8 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://react-cap-plc-case-study-git-master-olutayo-stephens-projects.vercel.app/" target="blank" className="block">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/taskmgt.png"
-                  alt="Task Management System"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Task Management System</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A task Management Application for employees to submit thier daily task"
-                >
-                  A Task Management Application for employees to submit thier daily task.
-                </p>
-                <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b>React Js, JavaScript, HTML, CSS, Bootstrap</p>
-                  <p><b><u>Backend:</u></b> Nodejs, MongoDB</p>
-                </small>
-              </div>
-            </a>
-            <a href="https://github.com/olutayo333" target="blank" className="block mt-6 text-center">
+
+            <a href="https://github.com/olutayo333" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Projects</span>
             </a>
           </div>
@@ -414,8 +476,6 @@ export default function Home() {
             <p className="text-white text-center">olutayostephen@gmail.com</p>
             <p className="text-white text-center">+234816360501</p>
             <div className="flex justify-center gap-4 mt-6">
-              {/* <Link className='mx-3' to='+2348163960501'> <span className='ms-5' >Phone: +234 8163960501</span> </Link>
-           <Link to='mailto:olutayostephen@gmail.com'> <span>Email: olutayostephen@gmail.com</span>  </Link> */}
               <button
                 aria-label="Send me an email"
                 title="Send me an email"
@@ -489,10 +549,8 @@ export default function Home() {
                 <FaSquareXTwitter className="w-6 h-6" />
                 <span className="sr-only">X</span>
               </a>
-
-              {/* https://twitter.com/OlutayoStephen1 */}
             </div>
-            <a href="/resume.pdf" className="block mt-6 text-center">
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center">
               <span className="inline-block px-4 py-2 bg-yellow-400 hover:bg-yellow-500 text-[#0D1321] font-bold rounded-lg transition duration-300">View My Resume</span>
             </a>
           </div>
@@ -514,7 +572,7 @@ export default function Home() {
               <p className="text-slate-400 italic">"He was a great resource for my company and my clients. He did great jobs on various projects. He helped increase the company sales and visibility on the internet through his Digital Marketing and Software Engineering skills. He worked tirelessly until goals and deadlines are met. He is always ready to learn and improve and welcomes feedback."</p>
               <p className="text-slate-200 mt-4 font-semibold">- Pyrafield Homes Limited</p>
             </div>
-            <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="blank" className="block mt-6 text-center">
+            <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Recommendations</span>
             </a>
           </div>
