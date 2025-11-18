@@ -18,7 +18,7 @@ export default function Home() {
         {/* Left Side */}
         <div className="md:w-2/3 w-full space-y-8 text-center md:text-left">
           <p className="text-2xl lg:text-5xl font-bold lg:leading-snug text-slate-100">
-            Crafting Modern, Scalable, Responsive, and High-Performing<br className="hidden md:block" />
+            Crafting Modern, Scalable, Responsive, and High Performing<br className="hidden md:block" />
             <span className="ml-1">Web & Native Applications</span>
           </p>
           <a
