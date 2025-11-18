@@ -177,7 +177,7 @@ export default function Home() {
             <a href="https://devmaincargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/maincargostation.PNG"
+                  src="/assets/maincargostation.png"
                   alt="Cargo Station"
                   width={400}
                   height={200}
@@ -424,7 +424,7 @@ export default function Home() {
             <a href="https://dev.buildrentsell.com/" target="_blank" rel="noopener noreferrer" className="block ">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/buildrentsell.png"
+                  src="/assets/buildrentsell.PNG"
                   alt="BuildRentSell Website"
                   width={400}
                   height={200}
