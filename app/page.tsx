@@ -9,14 +9,24 @@ import { FaFacebook, FaFlutter, FaGithubAlt, FaLinkedin, FaSquareXTwitter } from
 import { MdMarkEmailUnread } from "react-icons/md";
 import Link from "next/link";
 import { IoLogoFirebase, IoLogoWhatsapp } from "react-icons/io5";
+import { useEffect } from "react";
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 
 export default function Home() {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-in-out',
+    });
+  }, []);
   return (
     <div className="bg-[#0D1321] text-white min-h-screen">
       {/* SECTION 1 */}
       <section className=" mx-auto md:px-15 px-5 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
         {/* Left Side */}
-        <div className="md:w-2/3 w-full space-y-8 text-center md:text-left">
+        <div className="md:w-2/3 w-full space-y-8 text-center md:text-left" data-aos="fade-right">
           <p className="text-2xl lg:text-5xl font-bold lg:leading-snug text-slate-100">
             Crafting Modern, Scalable, Responsive, and High Performing<br className="hidden md:block" />
             <span className="ml-1">Web & Native Applications</span>
@@ -32,7 +42,7 @@ export default function Home() {
         </div>
 
         {/* Right Side */}
-        <div className="md:w-1/3 w-full flex justify-center md:justify-end">
+        <div className="md:w-1/3 w-full flex justify-center md:justify-end" data-aos="fade-left" data-aos-delay="200">
           <Image
             src="/assets/profilepics.png"
             alt="Stephen Ayanrinde"
@@ -48,97 +58,99 @@ export default function Home() {
       <section className=" mx-auto md:px-15 px-5 py-10">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10">
           {/* About Me */}
-          <div className="md:w-1/2 space-y-4">
+          <div className="md:w-1/2 space-y-2" data-aos="fade-up">
             <h2 className="text-3xl font-bold text-slate-100">About Me</h2>
             <h3 className="text-xl font-semibold text-slate-200">Software Engineer</h3>
             <p className="text-slate-400 leading-relaxed">
-              An experienced and results-driven Software Engineer specialized in modern, responsive Web and Native Application Development, with expertise spanning both Frontend and Backend technologies. I bring years of experience delivering robust solutions for reputable organizations across various industries.
+              I am a highly skilled, resourceful, and quality-driven Full Stack Software Engineer with strong proficiency in both web and native application development. I have worked extensively on multiple real-world, production-level projects, gaining solid hands-on experience across the full software development lifecycle.
               <br /><br />
-              Known for my attention to details and problem-solving mindset, I stay current with emerging technologies and thrive in fast-paced environments. I’m an effective communicator and collaborative team player, blending innovation with industry best practices to deliver scalable, high-performance applications.
+              I am well-versed in modern frontend and backend technologies, with a strong focus on building scalable, efficient, and maintainable solutions. My experience spans collaborating with cross-functional teams in professional environments, translating business requirements into technical solutions, and delivering high-quality software that meets industry standards.
+              <br /><br />
+              I am a clear communicator, effective team player, and practical problem-solver with a strong commitment to continuous learning and adaptability in fast-paced, evolving environments. I am passionate about contributing my technical expertise to a corporate team of professionals working collectively toward impactful and measurable goals.
             </p>
           </div>
 
           {/* Skills */}
-          <div className="md:w-1/2">
+          <div className="md:w-1/2" data-aos="fade-up" data-aos-delay="200">
             <h2 className="text-3xl font-bold text-slate-100 mb-6">Skills</h2>
             <div className="grid grid-cols-4 sm:grid-cols-5 gap-4">
-              <div title="React Native" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="React Native" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="50">
                 <TbBrandReactNative className="w-6 h-6 text-[#61DAFB] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">React Native</span>
               </div>
-              <div title="Next.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Next.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="100">
                 <RiNextjsFill className="w-6 h-6 text-white group-hover:text-[#38BDF8] transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Next.js</span>
               </div>
-              <div title="Flutter" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Flutter" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="150">
                 <FaFlutter className="w-6 h-6 text-[#02569B] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Flutter</span>
               </div>
-              <div title="Vue.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Vue.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="200">
                 <RiVuejsFill className="w-6 h-6 text-[#42b883] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Vue.js</span>
               </div>
-              <div title="React JS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="React JS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="250">
                 <RiReactjsLine className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">React JS</span>
               </div>
-              <div title="Angular" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Angular" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="50">
                 <FaAngular className="w-6 h-6 text-[#DD0031] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Angular</span>
               </div>
-              <div title="Laravel" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Laravel" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="100">
                 <FaLaravel className="w-6 h-6 text-[#FF2D20] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Laravel</span>
               </div>
-              <div title="Node.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Node.js" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="150">
                 <RiNodejsLine className="w-6 h-6 text-[#68A063] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Node.js</span>
               </div>
-              <div title="Tailwind" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Tailwind" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="200">
                 <RiTailwindCssFill className="w-6 h-6 text-[#38BDF8] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Tailwind</span>
               </div>
-              <div title="Bootstrap" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Bootstrap" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="250">
                 <FaBootstrap className="w-6 h-6 text-[#7952B3] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Bootstrap</span>
               </div>
-              <div title="PHP" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="PHP" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="50">
                 <SiPhp className="w-6 h-6 text-[#777BB4] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">PHP</span>
               </div>
-              <div title="Firebase" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Firebase" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="100">
                 <IoLogoFirebase className="w-6 h-6 text-[#FFCA28] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Firebase</span>
               </div>
-              <div title="MYSQL" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="MYSQL" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="150">
                 <TbBrandMysql className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">MySQL</span>
               </div>
-              <div title="Dart" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="Dart" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="200">
                 <SiDart className="w-6 h-6 text-[#0175C2] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">Dart</span>
               </div>
-              <div title="GitHub" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="GitHub" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="250">
                 <FaGithub className="w-6 h-6 text-white group-hover:text-[#f7df1e] transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">GitHub</span>
               </div>
-              <div title="TypeScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="TypeScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="50">
                 <SiTypescript className="w-6 h-6 text-[#3178C6] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">TypeScript</span>
               </div>
-              <div title="JavaScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="JavaScript" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="100">
                 <TbBrandJavascript className="w-6 h-6 text-[#f7df1e] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">JavaScript</span>
               </div>
-              <div title="WordPress" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="WordPress" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="150">
                 <FaWordpress className="w-6 h-6 text-[#21759B] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">WordPress</span>
               </div>
-              <div title="CSS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="CSS" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="200">
                 <SiCss3 className="w-6 h-6 text-[#264de4] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">CSS</span>
               </div>
-              <div title="HTML" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md">
+              <div title="HTML" className="bg-[#141d32] hover:bg-[#1f2a40] p-4 rounded-lg flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer transform hover:scale-105 hover:shadow-md" data-aos="zoom-in" data-aos-delay="250">
                 <FaHtml5 className="w-6 h-6 text-[#f16529] group-hover:text-white transition-colors duration-300" />
                 <span className="text-xs text-white mt-2">HTML</span>
               </div>
@@ -151,30 +163,30 @@ export default function Home() {
       {/* SECTION 3 */}
       <section className=" mx-auto lg:px-10 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
         <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
-          <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4">Projects</h2>
+          <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4" data-aos="fade-up">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <a href="https://devbackoffice-cargo-station.netlify.app" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://feokservices.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/cargostationbackoffice.PNG"
-                  alt="Cargo Station"
+                  src="/assets/Feok.PNG"
+                  alt="FEOK Services Official Website"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">CargoStation Backoffice </h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">FEOK Official Website</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A centralized backoffice system that streamlines logistics operations, admin tasks, and real‑time tracking."
+                  title="FEOK is a leading logistics solutions provider, specializing in vessel and cargo coordination, customs clearance, port agency services, inland haulage, warehousing, and procurement support."
                 >
-                  A centralized backoffice system that streamlines logistics operations, admin tasks, and real‑time tracking.
+                  FEOK is a leading logistics solutions provider, specializing in vessel and cargo coordination, customs clearance, port agency services, inland haulage, warehousing, and procurement support.
                 </p>
                 <small className="text-slate-300 ">
-                  <p><b><u>Frontend:</u></b> React JS, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
-                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p>
+                  <p><b><u>Frontend:</u></b> Wordpress, CSS, HTML, Javascript</p>
+                  {/* <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p> */}
                 </small>
               </div>
             </a>
-            <a href="https://devmaincargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://devmaincargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/maincargostation.PNG"
@@ -195,28 +207,28 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dev-swiftwave.netlify.app/login" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://seven-star-school-feeding-project-teal.vercel.app/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/swiftwavebackoffice.PNG"
-                  alt="Swiftwave"
+                  src="/assets/school-feeding.PNG"
+                  alt="Home Grown School Feeding Programme"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">SwiftWave Backoffice</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Home Grown School Feeding Programme</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A streamlined backoffice platform designed to simplify admin tasks, manage operations, and boost efficiency"
+                  title="System built to help food service teams work smarter. From aggregators and suppliers to cooks and verifiers"
                 >
-                  A streamlined backoffice platform designed to simplify admin tasks, manage operations, and boost efficiency.
+                 System built to help food service teams work smarter. From aggregators and suppliers to cooks and verifiers.
                 </p>
                 <small className="text-slate-300 ">
-                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux Toolkit, RTK Query, Lucid Icons, React Icons</p>
-                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Ollama, Mailtrap, VPS</p>
+                  <p><b><u>Frontend:</u></b>JavaScript, Next JS, Tailwind, Redux Toolkit, RTK Query, Lucid Icons, React Icons</p>
+                  <p><b><u>Backend:</u></b> Python, Django, PostgreSQL</p>
                 </small>
               </div>
             </a>
-            <a href="https://emraaysolutions.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://emraaysolutions.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/emraay.PNG"
@@ -236,7 +248,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="#" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
@@ -257,7 +269,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dev.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://dev.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/bongs.png"
@@ -278,7 +290,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devcargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://devcargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/cargostation.png"
@@ -299,7 +311,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dev-swiftwave.netlify.app" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://dev-swiftwave.netlify.app" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/swiftwave2.png"
@@ -320,7 +332,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devrealestatelink.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://devrealestatelink.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/realestate.png"
@@ -341,7 +353,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dpAnalytics.png"
@@ -361,8 +373,8 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dparagons.com/" target="_blank" rel="noopener noreferrer" className="block">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+            <a href="https://dparagons.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/dparagons.png"
                   alt="Dpragons Website"
@@ -381,8 +393,8 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://womenreform.ng/" target="_blank" rel="noopener noreferrer" className="block">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+            <a href="https://womenreform.ng/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/womenreform.png"
                   alt="Women Reform Organization Website"
@@ -401,8 +413,8 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://pyrafieldhomes.com.ng/" target="_blank" rel="noopener noreferrer" className="block">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+            <a href="https://pyrafieldhomes.com.ng/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/pyrafield.png"
                   alt="Pyrafield Homes Limited Website"
@@ -421,7 +433,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://dev.buildrentsell.com/" target="_blank" rel="noopener noreferrer" className="block ">
+            <a href="https://dev.buildrentsell.com/" target="_blank" rel="noopener noreferrer" className="block " data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/buildrentsell.PNG"
@@ -441,7 +453,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://bong-dev-backoffice.netlify.app/" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://bong-dev-backoffice.netlify.app/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/back_office.png"
@@ -463,14 +475,14 @@ export default function Home() {
               </div>
             </a>
 
-            <a href="https://github.com/olutayo333" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center">
+            <a href="https://github.com/olutayo333" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center" data-aos="zoom-in" data-aos-delay="400">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Projects</span>
             </a>
           </div>
         </div>
 
         <div className="md:w-1/4 w-full">
-          <div className="bg-gradient-to-br from-[#1E40AF] to-[#2563EB] p-8 rounded-lg shadow-2xl border-4 border-yellow-400 animate-pulse">
+          <div className="bg-gradient-to-br from-[#1E40AF] to-[#2563EB] p-8 rounded-lg shadow-2xl border-4 border-yellow-400 animate-pulse" data-aos="fade-left" data-aos-delay="200">
             <h2 className="text-4xl font-bold text-white mb-6 text-center">Contact Me</h2>
             <p className="text-white text-center mb-4">Get in touch for collaboration or inquiries!</p>
             <p className="text-white text-center">olutayostephen@gmail.com</p>
@@ -554,25 +566,25 @@ export default function Home() {
               <span className="inline-block px-4 py-2 bg-yellow-400 hover:bg-yellow-500 text-[#0D1321] font-bold rounded-lg transition duration-300">View My Resume</span>
             </a>
           </div>
-          <h2 className="text-4xl font-bold text-slate-100 mt-10 mb-6">Recommendations</h2>
+          <h2 className="text-4xl font-bold text-slate-100 mt-10 mb-6" data-aos="fade-up" data-aos-delay="300">Recommendations</h2>
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
               <p className="text-slate-400 italic">"I highly recommend Olutayo Stephen as a skilled and dedicated web developer. His expertise in front-end and back-end technologies, attention to detail, and problem-solving abilities make him a valuable asset to any team. He is proactive, adaptable, and consistently deliver high-quality work. Any organization would benefit from his technical skills and collaborative mindset."</p>
               <p className="text-slate-200 mt-4 font-semibold">- Ogunlade Adebayo, Software Engineer at Folio</p>
             </div>
-            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
               <p className="text-slate-400 italic">"I have the privilege of working with Mr Stephen at CEPHAS ICT Hub, He is a talented, hardworking, and dedicated Software Engineer with both Front End and Back End knowledge and experience. He is highly recommended."</p>
               <p className="text-slate-200 mt-4 font-semibold">- Ilesanmi Adedayo John, Graduate Assistant at LampNetS</p>
             </div>
-            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
               <p className="text-slate-400 italic">"During the time we worked together, I have seen how dedicated he is towards his work and how skillfully he overcomes complex challenges that are essential to being a software engineer."</p>
               <p className="text-slate-200 mt-4 font-semibold">- Ademola Abdullahi, Software Instructor at Cephas Hub</p>
             </div>
-            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+            <div className="bg-gradient-to-br from-[#1a2a44] to-[#141d32] p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
               <p className="text-slate-400 italic">"He was a great resource for my company and my clients. He did great jobs on various projects. He helped increase the company sales and visibility on the internet through his Digital Marketing and Software Engineering skills. He worked tirelessly until goals and deadlines are met. He is always ready to learn and improve and welcomes feedback."</p>
               <p className="text-slate-200 mt-4 font-semibold">- Pyrafield Homes Limited</p>
             </div>
-            <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center">
+            <a href="https://www.linkedin.com/in/ayanrinde-olutayo-stephen/recommendations" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center" data-aos="zoom-in" data-aos-delay="500">
               <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Recommendations</span>
             </a>
           </div>
