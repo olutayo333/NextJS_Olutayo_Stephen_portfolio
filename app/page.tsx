@@ -168,7 +168,7 @@ export default function Home() {
             <a href="https://feokservices.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/Feok.PNG"
+                  src="/assets/Feok.png"
                   alt="FEOK Services Official Website"
                   width={400}
                   height={200}
@@ -210,7 +210,7 @@ export default function Home() {
             <a href="https://seven-star-school-feeding-project-teal.vercel.app/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/school-feeding.PNG"
+                  src="/assets/school-feeding.png"
                   alt="Home Grown School Feeding Programme"
                   width={400}
                   height={200}
