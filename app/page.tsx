@@ -29,7 +29,7 @@ export default function Home() {
         <div className="md:w-2/3 w-full space-y-8 text-center md:text-left" data-aos="fade-right">
           <p className="text-2xl lg:text-5xl font-bold lg:leading-snug text-slate-100">
             Crafting Modern, Scalable, Responsive, and High Performing<br className="hidden md:block" />
-            <span className="ml-1">Web & Native Applications..</span>
+            <span className="ml-1">Web & Native Applications.</span>
           </p>
           <a
             href='https://docs.google.com/document/d/14rsRJHg61w0CfOcSs6irjDN4I8UvifWY'
@@ -210,7 +210,7 @@ export default function Home() {
             <a href="https://ngosupporthub.ng/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/ngohub.PNG"
+                  src="/assets/ngohub.png"
                   alt="NGO Support Hub Website"
                   width={400}
                   height={200}
@@ -231,7 +231,7 @@ export default function Home() {
             <a href="https://play.google.com/store/apps/details?id=com.sevenstar.plcap" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="400">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
-                  src="/assets/PLRCAP-Mobile.PNG"
+                  src="/assets/PLRCAP-Mobile.png"
                   alt="PLRCAP Mobile App"
                   width={400}
                   height={200}
