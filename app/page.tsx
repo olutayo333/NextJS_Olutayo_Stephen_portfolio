@@ -29,7 +29,7 @@ export default function Home() {
         <div className="md:w-2/3 w-full space-y-8 text-center md:text-left" data-aos="fade-right">
           <p className="text-2xl lg:text-5xl font-bold lg:leading-snug text-slate-100">
             Crafting Modern, Scalable, Responsive, and High Performing<br className="hidden md:block" />
-            <span className="ml-1">Web & Native Applications</span>
+            <span className="ml-1">Web & Native Applications..</span>
           </p>
           <a
             href='https://docs.google.com/document/d/14rsRJHg61w0CfOcSs6irjDN4I8UvifWY'
@@ -165,6 +165,111 @@ export default function Home() {
         <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
           <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4" data-aos="fade-up">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="https://app.personalbuildmanager.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="https://res.cloudinary.com/dfzlltckp/image/upload/v1783790891/brs/property-media/umgjcjlk8qahnezseupj.png"
+                  alt="Personal Build Manager Web App"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Personal Build Manager App</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A comprehensive web application for managing personal builds and construction projects efficiently."
+                >
+                  A comprehensive web application for managing personal builds and construction projects efficiently.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React, Next JS, Tailwind CSS</p>
+                  <p><b><u>Backend:</u></b> Laravel, MySQL, PHP</p>
+                </small>
+              </div>
+            </a>
+            <a href="https://personalbuildmanager.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/personlabuildmanager.png"
+                  alt="Personal Build Manager Landing Page"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">PBM Website</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="The official landing page for Personal Build Manager, showcasing features and services."
+                >
+                  The official Website for Personal Build Manager, showcasing features and services.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> Next JS, Tailwind CSS, TypeScript</p>
+                </small>
+              </div>
+            </a>
+
+            <a href="https://ngosupporthub.ng/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/ngohub.PNG"
+                  alt="NGO Support Hub Website"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">NGO Support Hub</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="A dedicated platform providing support, resources, and digital solutions for Non-Governmental Organizations."
+                >
+                  A dedicated platform providing support, resources, and digital solutions for Non-Governmental Organizations.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React, Next JS, Tailwind CSS</p>
+                </small>
+              </div>
+            </a>
+
+            <a href="https://play.google.com/store/apps/details?id=com.sevenstar.plcap" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="400">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/PLRCAP-Mobile.PNG"
+                  alt="PLRCAP Mobile App"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">PLRCAP Mobile App</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="PLRCAP is a dedicated ecosystem designed to bring NGOs and professional experts together in one secure, collaborative space. Whether you're looking to share professional insights, join sector-specific forums, or stay updated on impact-driven events, this is your home for social change."
+                >
+                  PLRCAP is a dedicated ecosystem designed to bring NGOs and professional experts together in one secure, collaborative space. Whether you're looking to share professional insights, join sector-specific forums, or stay updated on impact-driven events, this is your home for social change.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React Native, Expo</p>
+                  <p><b><u>Links:</u></b> <a href="https://play.google.com/store/apps/details?id=com.sevenstar.plcap" className="text-blue-400 hover:underline" target="_blank" rel="noreferrer">Android</a> | <a href="https://apps.apple.com/us/app/plrcap-ngo-hub/id6771758484?l=zh-Hans-CN&platform=ipad" className="text-blue-400 hover:underline" target="_blank" rel="noreferrer">iOS</a></p>
+                </small>
+              </div>
+            </a>
+
+            <a href="https://nextiqs.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="500">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/nextiqs.png"
+                  alt="Nextiqs Platform"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Nextiqs Platform</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="Event ticketing platform featuring seat management, car park management, and other comprehensive event operations capabilities."
+                >
+                  Event ticketing platform featuring seat management, car park management, and other comprehensive event operations capabilities.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React, Next JS, Tailwind CSS</p>
+                </small>
+              </div>
+            </a>
             <a href="https://feokservices.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
@@ -290,7 +395,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devcargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
+            <a href="https://devmilex.cargostation.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/cargostation.png"
@@ -299,7 +404,7 @@ export default function Home() {
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">CargoStation MileX</h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Drovo Dispatch</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
                   title="A proprietary, end-to-end technology solution to manage the delivery of items from a brand's store directly to their end customers."
                 >
@@ -364,35 +469,16 @@ export default function Home() {
                 />
                 <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">DpAnalytics Solutions Website</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A Company website developed with Content Management Sysytem (Wordpress)."
+                  title="A Company website developed with React."
                 >
-                  A Company website developed with Content Management Sysytem (Wordpress) .
+                  A Company website developed with React.
                 </p>
                 <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b>Wordpress</p>
+                  <p><b><u>Frontend:</u></b>React, Javascript, HTML, CSS, Tailwind</p>
                 </small>
               </div>
             </a>
-            <a href="https://dparagons.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/dparagons.png"
-                  alt="Dpragons Website"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Dpragons Website</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A Company website developed with Content Management Sysytem (Wordpress)."
-                >
-                  A Company website developed with Content Management Sysytem (Wordpress) .
-                </p>
-                <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b>Wordpress</p>
-                </small>
-              </div>
-            </a>
+
             <a href="https://womenreform.ng/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
                 <Image
@@ -453,30 +539,14 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://bong-dev-backoffice.netlify.app/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/back_office.png"
-                  alt="Bongs backoffice"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Bongs Backoffice</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="A backoffice system for managing modules, subscription, subscribers and users, and price settings in BONGS ERP System."
-                >
-                  A Backoffice system for managing modules, subscription, subscribers and users, and price settings in BONGS ERP System.
-                </p>
-                <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b>React, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
-                  <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, Mailtrap, VPS</p>
-                </small>
-              </div>
-            </a>
 
-            <a href="https://github.com/olutayo333" target="_blank" rel="noopener noreferrer" className="block mt-6 text-center" data-aos="zoom-in" data-aos-delay="400">
-              <span className="inline-block px-4 py-2 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300">See More Of My Projects</span>
+
+
+
+          </div>
+          <div className="col-span-1 md:col-span-3 mt-8 mb-4 flex justify-center">
+            <a href="https://github.com/olutayo333" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 bg-[#2563EB] hover:bg-[#1E40AF] text-white font-semibold rounded-lg transition duration-300 text-lg">
+              🔗 See More Of My Projects
             </a>
           </div>
         </div>
