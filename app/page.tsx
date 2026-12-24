@@ -214,7 +214,7 @@ export default function Home() {
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/nextiqs.png"
-                  alt="Nextiqs Platform"
+                  alt="NexTiqs"
                   width={400}
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
