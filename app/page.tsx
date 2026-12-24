@@ -165,6 +165,72 @@ export default function Home() {
         <div className="md:w-3/4 w-full pr-6 border-r-1 text-slate-600">
           <h2 className="text-4xl font-bold text-slate-100 mb-6 ms-4" data-aos="fade-up">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="https://deskfront.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/deskfront.png"
+                  alt="Deskfront"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Deskfront</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="Multi-tenant CRM platform to capture leads, talk to customers, and run campaigns in one place — featuring live chat, deals, automations, email inbox, bookings, invoices, and analytics."
+                >
+                  Multi-tenant CRM platform to capture leads, talk to customers, and run campaigns in one place with live chat, deals, automations, and analytics.
+                </p>
+                <small className="text-slate-300 ">
+                  <p><b><u>Frontend:</u></b> React, Next JS, TypeScript, Tailwind CSS, Redux Toolkit, Axios, Socket.IO Client, Recharts</p>
+                  <p><b><u>Backend:</u></b> Laravel, PHP, MySQL</p>
+                </small>
+              </div>
+            </a>
+            <div className="block" data-aos="fade-up" data-aos-delay="200">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 group">
+                <a href="https://play.google.com/store/apps/details?id=com.dpanalytics.deskfront&hl=en" target="_blank" rel="noopener noreferrer" className="block">
+                  <Image
+                    src="/assets/deskfront_mobile.png"
+                    alt="Deskfront Mobile App"
+                    width={400}
+                    height={200}
+                    className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Deskfront Mobile App</h3>
+                </a>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="The mobile companion app for Deskfront CRM, allowing teams to capture leads, chat with customers in real time, and manage campaigns and deals on the go."
+                >
+                  The mobile companion app for Deskfront CRM, allowing teams to capture leads, chat with customers, and manage deals on the go.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React Native, Expo</p>
+                  <p><b><u>Backend:</u></b> Laravel, PHP, MySQL</p>
+                  <p><b><u>Links:</u></b> <a href="https://play.google.com/store/apps/details?id=com.dpanalytics.deskfront&hl=en" className="text-blue-400 hover:underline" target="_blank" rel="noopener noreferrer">Android</a> | <a href="https://apps.apple.com/us/app/deskfront/id6844023291" className="text-blue-400 hover:underline" target="_blank" rel="noopener noreferrer">iOS</a></p>
+                </small>
+              </div>
+            </div>
+            <a href="https://nextiqs.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
+              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
+                <Image
+                  src="/assets/nextiqs.png"
+                  alt="Nextiqs Platform"
+                  width={400}
+                  height={200}
+                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
+                />
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Nextiqs Platform</h3>
+                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
+                  title="An all-in-one event ticketing and space management platform featuring seat management, car park management, QR pass scanning, ticket upgrades, multi-date and recurring space bookings, blackout scheduling, and escrow payouts."
+                >
+                  An all-in-one event ticketing and space management platform featuring seat management, car park management, space bookings, QR passes, and full event operations.
+                </p>
+                <small className="text-slate-300">
+                  <p><b><u>Frontend:</u></b> React, Next JS, TypeScript, Tailwind CSS, Recharts, Lucide Icons</p>
+                  <p><b><u>Backend:</u></b> Next.js API Routes, Node.js, Supabase (PostgreSQL), Stripe, Paystack, Resend, ZeptoMail, Gemini AI, JWT</p>
+                </small>
+              </div>
+            </a>
             <a href="https://app.personalbuildmanager.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
@@ -250,26 +316,6 @@ export default function Home() {
               </div>
             </a>
 
-            <a href="https://nextiqs.com" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="500">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/nextiqs.png"
-                  alt="Nextiqs Platform"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Nextiqs Platform</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="Event ticketing platform featuring seat management, car park management, and other comprehensive event operations capabilities."
-                >
-                  Event ticketing platform featuring seat management, car park management, and other comprehensive event operations capabilities.
-                </p>
-                <small className="text-slate-300">
-                  <p><b><u>Frontend:</u></b> React, Next JS, Tailwind CSS</p>
-                </small>
-              </div>
-            </a>
             <a href="https://feokservices.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="100">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
@@ -291,7 +337,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="https://devmaincargostation.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
+            <a href="https://app.cargostation.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/maincargostation.PNG"
@@ -300,7 +346,7 @@ export default function Home() {
                   height={200}
                   className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
                 />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Freigth Forwarding App </h3>
+                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">CargoStation</h3>
                 <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
                   title="A logistics solution that streamlines global freight forwarding, ensuring efficient transport from suppliers to customers."
                 >
@@ -309,27 +355,6 @@ export default function Home() {
                 <small className="text-slate-300 ">
                   <p><b><u>Frontend:</u></b> React JS, Next JS, Tailwind, Redux, RTK Query, Lucid Icons, React Icons</p>
                   <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS</p>
-                </small>
-              </div>
-            </a>
-            <a href="https://seven-star-school-feeding-project-teal.vercel.app/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
-              <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
-                <Image
-                  src="/assets/school-feeding.png"
-                  alt="Home Grown School Feeding Programme"
-                  width={400}
-                  height={200}
-                  className="rounded-lg w-full h-48 object-cover p-2 group-hover:scale-105 transition-transform duration-300"
-                />
-                <h3 className="text-xl font-semibold text-slate-200 mt-4 group-hover:text-white transition-colors duration-300">Home Grown School Feeding Programme</h3>
-                <p className="text-slate-400 mt-2 lg:line-clamp-2 mb-2"
-                  title="System built to help food service teams work smarter. From aggregators and suppliers to cooks and verifiers"
-                >
-                 System built to help food service teams work smarter. From aggregators and suppliers to cooks and verifiers.
-                </p>
-                <small className="text-slate-300 ">
-                  <p><b><u>Frontend:</u></b>JavaScript, Next JS, Tailwind, Redux Toolkit, RTK Query, Lucid Icons, React Icons</p>
-                  <p><b><u>Backend:</u></b> Python, Django, PostgreSQL</p>
                 </small>
               </div>
             </a>
@@ -353,7 +378,7 @@ export default function Home() {
                 </small>
               </div>
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
+            {/* <a href="#" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="200">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
                   src="/assets/riderapp.png"
@@ -373,7 +398,7 @@ export default function Home() {
                   <p><b><u>Backend:</u></b> Laravel, MySQL, Cloudinary, DeepSeek OpenAI, Mailtrap, VPS, Firebase</p>
                 </small>
               </div>
-            </a>
+            </a> */}
             <a href="https://dev.dpanalyticsolution.com/" target="_blank" rel="noopener noreferrer" className="block" data-aos="fade-up" data-aos-delay="300">
               <div className="ms-2 md:ms-0 lg:h-[400px] flex flex-col justify-between bg-gradient-to-br from-[#1a2a44] to-[#141d32] px-2 py-3 rounded-lg shadow-lg hover:shadow-xl hover:from-[#1e3652] hover:to-[#1f2a40] transition-all duration-300 cursor-pointer group">
                 <Image
